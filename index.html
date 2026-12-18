@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>С днём рождения! ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="birthday-page">
+
+        <!-- ЭКРАН 1: ПИСЬМО -->
+        <section class="content">
+
+            <!-- Заголовок -->
+            <p class="small-heading">
+               ♡ A SPECIAL DAY FOR PAPA ♡
+            </p>
+
+            <h1>
+                Сегодня твой
+                <span>день рождения!</span>
+            </h1>
+
+            <p class="subtitle">
+                Поэтому открой этот подарочек ♡
+            </p>
+
+            <!-- Подарок -->
+            <div class="gift-area">
+
+                <div class="gift-shadow"></div>
+
+                <div class="gift" id="gift">
+
+                    <!-- Спрятанное письмо -->
+                    <div class="gift-letter" id="giftLetter">
+
+                        <div class="letter-heart">♥</div>
+
+                        <h3>Дорогой папа!</h3>
+
+                        <p>
+                            Сегодня особенная дата, потому что именно
+                            в эту дату родился ты!
+                        </p>
+
+                        <p>
+                            Я хочу пожелать тебе побольше поводов
+                            улыбаться, приятных неожиданностей,
+                            исполнения желаний, много денег,
+                            путешествий и крутых моментов.
+                        </p>
+
+                        <p>
+                            Я не знала что можно было тебе подарить,
+                            поэтому сделала небольшой сайтик с пожеланиями)
+                        </p>
+
+                        <div class="letter-signature">
+                            Люблю тебя ♡
+                        </div>
+
+                    </div>
+
+                    <!-- Крышка коробки -->
+                    <div class="gift-lid">
+
+                        <div class="lid-ribbon"></div>
+
+                        <div class="bow">
+                            <div class="bow-loop bow-left"></div>
+                            <div class="bow-loop bow-right"></div>
+                            <div class="bow-center"></div>
+                        </div>
+
+                    </div>
+
+                    <!-- Основание коробки -->
+                    <div class="gift-box">
+
+                        <div class="box-ribbon"></div>
+
+                        <div class="box-heart">♥</div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Кнопка открытия -->
+            <button class="open-button" id="openButton">
+
+                <span>Открыть сюрприз</span>
+
+                <span class="button-arrow">→</span>
+
+            </button>
+
+            <!-- Сообщение после открытия -->
+            <div class="result-message" id="resultMessage">
+
+                <span>♥</span>
+
+                Ура! Это только начало. Тыкай дальше
+
+            </div>
+
+            <!-- Кнопка "Дальше" (появляется после открытия письма) -->
+            <button class="next-button" id="nextButton" hidden>
+
+                <span> -Тык- </span>
+
+                <span class="button-arrow">→</span>
+
+            </button>
+
+            <p class="bottom-note">
+                MADE WITH LOVE ♡
+            </p>
+
+        </section>
+
+        <!-- ЭКРАН 2: ТРИ ПОДАРКА -->
+<section class="gifts-screen" id="giftsScreen">
+
+    <p class="small-heading">
+        Это три коробочки.
+        Нажимай на них, чтобы узнать пожелания
+    </p>
+
+    <h2 class="gifts-title">
+        Выбирай любой ♡
+    </h2>
+
+    <div class="gifts-row">
+
+        <!-- Подарок 1 — розовый -->
+        <div class="mini-gift gift-pink" data-gift="1">
+
+            <div class="mini-letter">
+                <div class="letter-heart">♥</div>
+                <p>Пусть в жизни всё складывается лучшим образом.
+                Всегда будет много работы и не будет проблем.
+                </p>
+            </div>
+
+            <div class="mini-lid">
+                <div class="mini-bow"></div>
+            </div>
+
+            <div class="mini-box">
+                <div class="mini-ribbon"></div>
+            </div>
+
+        </div>
+
+        <!-- Подарок 2 — сиреневый -->
+        <div class="mini-gift gift-lilac" data-gift="2">
+
+            <div class="mini-letter">
+                <div class="letter-heart">♥</div>
+                <p>Пусть будет много денег и вариантов городов в котрые можно сгонять.</p>
+            </div>
+
+            <div class="mini-lid">
+                <div class="mini-bow"></div>
+            </div>
+
+            <div class="mini-box">
+                <div class="mini-ribbon"></div>
+            </div>
+
+        </div>
+
+        <!-- Подарок 3 — персиковый -->
+        <div class="mini-gift gift-peach" data-gift="3">
+
+            <div class="mini-letter">
+                <div class="letter-heart">♥</div>
+                <p>Пусть у тебя всегда будет хорошее здоровье!</p>
+            </div>
+
+            <div class="mini-lid">
+                <div class="mini-bow"></div>
+            </div>
+
+            <div class="mini-box">
+                <div class="mini-ribbon"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <p class="gifts-hint" id="giftsHint">
+        Нажми на любой подарок
+    </p>
+        <button class="next-button" id="nextButton2" hidden>
+        <span>Дальше</span>
+        <span class="button-arrow">→</span>
+    </button>
+
+</section>
+        <!-- ЭКРАН 3: КОЛЕСО ФОРТУНЫ -->
+<section class="wheel-screen" id="wheelScreen">
+
+    <p class="small-heading">
+        КОЛЕСО ПРЕДСКАЗАНИЙ НА ЭТОТ ГОД
+    </p>
+
+    <h2 class="wheel-title">
+        Крути и узнай, что ждёт впереди ♡
+    </h2>
+
+    <div class="wheel-wrap">
+
+        <div class="wheel-pointer"></div>
+
+        <div class="wheel" id="wheel">
+
+            <div class="wheel-sector sector-1">♥</div>
+            <div class="wheel-sector sector-2">★</div>
+            <div class="wheel-sector sector-3">♡</div>
+            <div class="wheel-sector sector-4">✦</div>
+            <div class="wheel-sector sector-5">♥</div>
+            <div class="wheel-sector sector-6">★</div>
+
+        </div>
+
+        <div class="wheel-center">КРУТИ</div>
+
+    </div>
+
+    <div class="wheel-result" id="wheelResult">
+        <span>♥</span>
+        <p id="wheelResultText"></p>
+    </div>
+        <button class="next-button" id="nextButton3" hidden>
+        <span>Дальше</span>
+        <span class="button-arrow">→</span>
+    </button>
+
+</section>
+
+    </main>
+    <!-- ЭКРАН 4: ФИНАЛ С ФОТО -->
+<section class="final-screen" id="finalScreen">
+
+    <canvas class="confetti-canvas" id="confettiCanvas"></canvas>
+
+    <img
+        class="final-photo"
+        id="finalPhoto"
+        src="photo.jpg"
+        alt="С днём рождения!"
+    >
+
+    <audio id="birthdayMusic" src="happy-birthday.mp3" preload="auto"></audio>
+
+</section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
